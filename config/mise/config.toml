@@ -1,13 +1,11 @@
 [settings]
 
-
 [tools]
 go = "latest"
 jj = "latest"
 jjui = "latest"
 shellcheck = "latest"
 uv = "latest"
-"npm:@anthropic-ai/claude-code" = "latest"
 python = "latest"
 "go:github.com/omarkohl/jip" = "latest"
 node = "latest"
