@@ -126,13 +126,6 @@ if has('clipboard')
     elseif has('unnamed')
         set clipboard=unnamed          " Use * register (X11 primary selection)
     endif
-
-    " Additional explicit clipboard shortcuts (these always work)
-    vnoremap <leader>c "+y            " Copy selection to clipboard
-    nnoremap <leader>c "+yy           " Copy current line to clipboard
-    nnoremap <leader>v "+p            " Paste from clipboard after cursor
-    nnoremap <leader>V "+P            " Paste from clipboard before cursor
-    inoremap <C-v> <C-r>+             " Paste from clipboard in insert mode
 else
     " Fallback: manual clipboard commands using external tools
     " Copy to system clipboard
