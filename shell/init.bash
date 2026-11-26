@@ -36,3 +36,8 @@ if command -v jip >/dev/null; then
     # shellcheck source=/dev/null
     source <(jip completion bash)
 fi
+
+if command -v fzf >/dev/null; then
+    # shellcheck source=/dev/null
+    source "$HOME/dotfiles/shell/fzf.bash"
+fi

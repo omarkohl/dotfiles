@@ -30,7 +30,7 @@ Plug 'tpope/vim-unimpaired'         " Handy bracket mappings
 
 " File navigation
 Plug 'preservim/nerdtree'           " File explorer
-Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+Plug 'junegunn/fzf'                 " The fzf program comes from mise
 Plug 'junegunn/fzf.vim'             " Fuzzy finder
 
 " Code completion and language support
@@ -188,8 +188,12 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <leader>x :x<CR>
 
+" Fuzzy search (fzf.vim)
+nnoremap <leader>r :History<CR>
+nnoremap <leader>/ :BLines<CR>
+
 " Buffer navigation
-nnoremap <leader>b :buffers<CR>:buffer<Space>
+nnoremap <leader>b :Buffers<CR>
 nnoremap <leader>n :bnext<CR>
 nnoremap <leader>p :bprevious<CR>
 

@@ -40,8 +40,10 @@ This directory contains my vim and neovim configuration using vim-plug for plugi
   - `Ctrl+n` - Toggle NERDTree
   - `Ctrl+p` - Fuzzy find files
   - `Ctrl+f` - Fuzzy search text in files
+  - `,r` - Fuzzy find recent files
+  - `,/` - Fuzzy search lines in the current buffer
 - **Buffer management**:
-  - `,b` - List buffers
+  - `,b` - Fuzzy find buffers
   - `,n` - Next buffer
   - `,p` - Previous buffer
 - **Quick actions**:
