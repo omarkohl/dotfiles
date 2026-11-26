@@ -22,3 +22,4 @@ state/langfuse_hook.log
 stats-cache.json
 .litellm.key
 session-env/
+skills/openspec*
