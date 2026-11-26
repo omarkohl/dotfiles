@@ -42,6 +42,11 @@ create_symlink() {
         return 1
     fi
 
+    # Nothing to do if the link is already correct
+    if [[ "$(readlink "$target")" == "$source" ]]; then
+        return 0
+    fi
+
     backup_if_exists "$target"
 
     mkdir -p "$(dirname "$target")"
