@@ -82,6 +82,20 @@ main() {
         create_symlink "$DOTFILES_DIR/shell/zshrc" "$HOME/.zshrc"
     fi
 
+    # Load the shared setup from ~/.bashrc, which stays local to the machine
+    # shellcheck disable=SC2016  # $HOME must be expanded by .bashrc
+    local source_line='source "$HOME/dotfiles/shell/init.bash"'
+    if ! grep -qxF "$source_line" "$HOME/.bashrc" 2>/dev/null; then
+        printf '\n%s\n' "$source_line" >> "$HOME/.bashrc"
+        info "Added shared shell setup to $HOME/.bashrc"
+    fi
+
+    # Start the long history with the existing history (one time only)
+    if [[ ! -e "$HOME/.bash_history_long" && -e "$HOME/.bash_history" ]]; then
+        cp "$HOME/.bash_history" "$HOME/.bash_history_long"
+        info "Copied $HOME/.bash_history to $HOME/.bash_history_long"
+    fi
+
     # Install git config
     info "Installing git configuration..."
     if [[ -f "$DOTFILES_DIR/git/gitconfig" ]]; then
