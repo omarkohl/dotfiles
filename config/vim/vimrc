@@ -126,15 +126,6 @@ if has('clipboard')
     elseif has('unnamed')
         set clipboard=unnamed          " Use * register (X11 primary selection)
     endif
-else
-    " Fallback: manual clipboard commands using external tools
-    " Copy to system clipboard
-    vnoremap <leader>c :w !xclip -selection clipboard<CR><CR>
-    nnoremap <leader>c :.w !xclip -selection clipboard<CR><CR>
-
-    " Paste from system clipboard
-    nnoremap <leader>v :r !xclip -selection clipboard -o<CR>
-    inoremap <C-v> <Esc>:r !xclip -selection clipboard -o<CR>a
 endif
 
 " Backup and swap files
