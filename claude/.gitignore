@@ -1,12 +1,14 @@
 .credentials.json
 .last-cleanup
 .last-update-result.json
+.litellm.key
 /backups/
 /cache/
 /paste-cache/
 /plans/
 /plugins/
 /sessions/
+/state/
 /statusline.sh
 /tasks/
 /telemetry/
@@ -17,9 +19,7 @@ daemon/
 jobs/
 mcp-needs-auth-cache.json
 policy-limits.json
-settings.json
-state/langfuse_hook.log
-stats-cache.json
-.litellm.key
 session-env/
+settings.json
 skills/openspec*
+stats-cache.json
